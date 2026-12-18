@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jewellery &amp; Diamond Details</title>
+
+<style>
+  :root {
+    --ink:#242424;
+    --muted:#666;
+    --gold:#a77b32;
+    --line:#d8d2c7;
+  }
+
+  * {
+    box-sizing:border-box;
+  }
+
+  body {
+    margin:0;
+    padding:32px 16px;
+    background:#f1f0ed;
+    color:var(--ink);
+    font-family:Georgia, "Times New Roman", serif;
+  }
+
+  .sheet {
+    width:min(900px,100%);
+    margin:0 auto;
+    background:#fff;
+    border:1px solid #d5d1c9;
+    box-shadow:0 8px 30px rgba(0,0,0,.08);
+    padding:42px 48px 30px;
+    position:relative;
+  }
+
+  /* Header: Logo first, followed by certificate text */
+  .top {
+    display:flex;
+    align-items:center;
+    gap:30px;
+    border-bottom:2px solid #292929;
+    padding-bottom:18px;
+  }
+
+  .logo {
+    flex:0 0 180px;
+  }
+
+  .logo img {
+    display:block;
+    width:100%;
+    height:auto;
+  }
+
+  .header-text {
+    flex:1;
+    text-align:left;
+  }
+
+  .brand {
+    font:bold 22px/1.15 Arial,sans-serif;
+    letter-spacing:.04em;
+  }
+
+  .subtitle {
+    margin-top:5px;
+    font:12px Arial,sans-serif;
+    color:var(--muted);
+    letter-spacing:.12em;
+  }
+
+  .ample {
+    margin:18px 0 22px;
+    text-align:center;
+    font:bold 11px Arial,sans-serif;
+    letter-spacing:.16em;
+    color:#8a6427;
+  }
+
+  .meta {
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    font:13px Arial,sans-serif;
+    margin-bottom:22px;
+  }
+
+  .meta strong {
+    letter-spacing:.04em;
+  }
+
+  .ring-photo {
+    margin:0 0 24px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+
+  .ring-photo img {
+    display:block;
+    max-width:100%;
+    max-height:230px;
+    width:auto;
+    height:auto;
+    object-fit:contain;
+  }
+
+  .details {
+    display:grid;
+    grid-template-columns:190px 1fr;
+    gap:0 18px;
+    font:15px/1.55 Arial,sans-serif;
+  }
+
+  .label {
+    padding:9px 0;
+    border-bottom:1px solid var(--line);
+    font-weight:bold;
+    font-size:12px;
+    letter-spacing:.04em;
+  }
+
+  .value {
+    padding:9px 0;
+    border-bottom:1px solid var(--line);
+  }
+
+  .stone-lines {
+    margin:0;
+    padding-left:18px;
+  }
+
+  .note {
+    margin-top:22px;
+    font:13px/1.5 Arial,sans-serif;
+    color:#444;
+  }
+
+  .footer {
+    margin-top:34px;
+    padding-top:14px;
+    border-top:1px solid var(--line);
+    display:flex;
+    justify-content:space-between;
+    gap:18px;
+    font:11px Arial,sans-serif;
+    color:var(--muted);
+  }
+
+  .watermark {
+    position:absolute;
+    inset:0;
+    display:grid;
+    place-items:center;
+    pointer-events:none;
+    transform:rotate(-25deg);
+    font:bold clamp(28px,6vw,58px) Arial,sans-serif;
+    color:rgba(160,125,65,.09);
+    letter-spacing:.12em;
+  }
+
+  @media (max-width:600px) {
+    .sheet {
+      padding:26px 20px;
+    }
+
+    .top {
+      gap:14px;
+    }
+
+    .logo {
+      flex:0 0 110px;
+    }
+
+    .brand {
+      font-size:17px;
+    }
+
+    .details {
+      grid-template-columns:118px 1fr;
+      gap:0 10px;
+      font-size:13px;
+    }
+
+    .meta {
+      flex-direction:column;
+    }
+  }
+
+  @media print {
+    body {
+      background:#fff;
+      padding:0;
+    }
+
+    .sheet {
+      width:100%;
+      box-shadow:none;
+      border:1px solid #bbb;
+    }
+
+    @page {
+      size:A4;
+      margin:12mm;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<main class="sheet">
+
+  <header class="top">
+
+    <div class="logo">
+      <img src="https://cdn.shopify.com/s/files/1/0562/4011/1678/files/CaratLane_TATA_Lockup_Logo_page-0002.jpg?v=1754409343" alt="CaratLane TATA Logo">
+    </div>
+
+    <div class="header-text">
+      <div class="brand">JEWELLERY &amp; DIAMOND DETAILS</div>
+      <div class="subtitle">SPECIFICATION SUMMARY</div>
+    </div>
+
+  </header>
+
+  <div class="ample">LABORATORY GRADING REPORT</div>
+
+  <div class="meta">
+    <div>
+      <strong>REFERENCE NO.</strong><br>
+      8973-4743091-373893-5
+    </div>
+
+    <div>
+      <strong>ITEM</strong><br>
+      18K White Gold Ring
+    </div>
+  </div>
+
+  <figure class="ring-photo">
+    <img src="ring.png" alt="18K white gold diamond ring">
+  </figure>
+
+  <section class="details" aria-label="Jewellery specifications">
+
+    <div class="label">DESCRIPTION</div>
+    <div class="value">
+      Ring set in 18K white gold with natural diamonds; gross weight 5.370 g; net metal weight 5.092 g; total diamond weight 1.39 ct.
+    </div>
+
+    <div class="label">METAL</div>
+    <div class="value">18K White Gold (18K WG)</div>
+
+    <div class="label">GROSS WEIGHT</div>
+    <div class="value">5.370 g</div>
+
+    <div class="label">NET WEIGHT</div>
+    <div class="value">5.092 g</div>
+
+    <div class="label">DIAMOND DETAILS</div>
+    <div class="value">
+      <ul class="stone-lines">
+        <li>Ring Band - 28 round natural stones weighing 0.27 carats in total, with VS clarity and E–F colour.</li>
+        <li>Center - 1 round natural stone weighing 1.12 carats, with VS clarity and E–F colour.</li>
+      </ul>
+    </div>
+
+    <div class="label">TOTAL DIAMOND WEIGHT</div>
+    <div class="value">1.39 ct</div>
+
+    <div class="label">COLOUR / CLARITY</div>
+    <div class="value">E–F / VS</div>
+
+    <div class="label">CUT</div>
+    <div class="value">Round Brilliant Cut</div>
+
+  </section>
+
+  <footer class="footer">
+  </footer>
+
+</main>
+
+
+
+
+</body></html>
